@@ -1,0 +1,779 @@
+
+/* ==============================
+   BERINGIN SMART - LOGIN
+   Lavender Modern Design
+================================ */
+
+.login-content {
+  --background: #f6f3fc;
+  font-family: Arial, sans-serif;
+}
+
+.login-wrapper {
+  min-height: 100%;
+  width: 100%;
+  display: flex;
+  background: #ffffff;
+}
+
+/* PANEL KIRI */
+
+.login-visual {
+  width: 48%;
+  min-height: 100vh;
+  padding: 42px 55px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(145deg, #7660b5, #9b83d4 55%, #c2afea);
+}
+
+.login-visual::before,
+.login-visual::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+.login-visual::before {
+  width: 390px;
+  height: 390px;
+  top: -150px;
+  right: -140px;
+}
+
+.login-visual::after {
+  width: 300px;
+  height: 300px;
+  bottom: -120px;
+  left: -120px;
+}
+
+/* BRAND */
+
+.visual-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  position: relative;
+  z-index: 2;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.visual-logo,
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.visual-logo {
+  color: #7964b8;
+  background: white;
+}
+
+/* KONTEN VISUAL */
+
+.visual-main {
+  position: relative;
+  z-index: 2;
+  margin-top: 20px;
+}
+
+.visual-tag {
+  display: inline-block;
+  padding: 9px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.visual-main h1 {
+  margin: 27px 0 18px;
+  font-size: clamp(30px, 3.5vw, 48px);
+  line-height: 1.2;
+  font-weight: 800;
+  color: white;
+}
+
+.visual-main h1 span {
+  color: #eee5ff;
+}
+
+.visual-main p {
+  max-width: 410px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ILUSTRASI */
+
+.visual-illustration {
+  height: 190px;
+  margin-top: 25px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illustration-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.circle-a {
+  width: 180px;
+  height: 180px;
+}
+
+.circle-b {
+  width: 135px;
+  height: 135px;
+}
+
+.illustration-document {
+  width: 115px;
+  height: 135px;
+  border-radius: 15px;
+  background: white;
+  color: #8068c0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  box-shadow: 0 18px 40px rgba(45, 28, 87, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+.illustration-document > ion-icon {
+  font-size: 39px;
+}
+
+.document-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 55px;
+}
+
+.document-lines span {
+  height: 5px;
+  border-radius: 10px;
+  background: #e7e0f5;
+}
+
+.document-lines span:last-child {
+  width: 65%;
+}
+
+.document-check {
+  position: absolute;
+  right: -14px;
+  bottom: 15px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #8f79cc;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.floating-icon {
+  width: 45px;
+  height: 45px;
+  position: absolute;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  font-size: 22px;
+  z-index: 3;
+}
+
+.floating-one {
+  left: 20%;
+  top: 25px;
+}
+
+.floating-two {
+  right: 20%;
+  bottom: 15px;
+}
+
+/* FOOTER PANEL KIRI */
+
+.visual-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* PANEL KANAN */
+
+.login-panel {
+  flex: 1;
+  min-height: 100vh;
+  padding: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: #faf9fd;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* BRAND MOBILE */
+
+.login-mobile-brand {
+  display: none;
+}
+
+/* JUDUL LOGIN */
+
+.login-heading {
+  margin-bottom: 38px;
+}
+
+.login-eyebrow {
+  color: #8a73c4;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.login-heading h2 {
+  margin: 13px 0 10px;
+  color: #302747;
+  font-size: 31px;
+  font-weight: 800;
+}
+
+.login-heading p {
+  margin: 0;
+  color: #898397;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group label {
+  color: #39314c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.input-icon-wrapper {
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  border: 1px solid #e8e2f2;
+  border-radius: 13px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.input-icon-wrapper:focus-within {
+  border-color: #957bd0;
+  box-shadow: 0 0 0 3px rgba(149, 123, 208, 0.12);
+}
+
+.input-icon-wrapper > ion-icon {
+  color: #9b88c7;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.custom-input {
+  flex: 1;
+  min-height: 48px;
+  --color: #39314c;
+  --placeholder-color: #b0aabe;
+  --placeholder-opacity: 1;
+  --background: transparent;
+  --padding-start: 0;
+  --padding-end: 0;
+  font-size: 13px;
+}
+
+.custom-input::part(native) {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* TOMBOL PASSWORD */
+
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #8b75c1;
+  padding: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ERROR */
+
+.login-error {
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: #fff0f0;
+  font-size: 12px;
+}
+
+/* TOMBOL MASUK */
+
+ion-button.login-button {
+  height: 53px;
+  margin: 10px 0 0;
+  --background: linear-gradient(110deg, #7963b8, #a08ad8);
+  --background-hover: #7059ad;
+  --border-radius: 13px;
+  --box-shadow: 0 9px 20px rgba(121, 99, 184, 0.23);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: none;
+}
+
+/* KEAMANAN */
+
+.login-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 35px;
+  color: #9a94a7;
+  font-size: 11px;
+}
+
+.login-security ion-icon {
+  color: #927bc9;
+  font-size: 17px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 900px) {
+  .login-visual {
+    width: 42%;
+    padding: 35px 28px;
+  }
+
+  .login-panel {
+    padding: 30px;
+  }
+
+  .visual-main h1 {
+    font-size: 34px;
+  }
+
+  .visual-footer {
+    flex-direction: column;
+  }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 650px) {
+  .login-wrapper {
+    min-height: 100%;
+    display: block;
+    background: #faf9fd;
+  }
+
+  .login-visual {
+    display: none;
+  }
+
+  .login-panel {
+    min-height: 100vh;
+    padding: 35px 24px;
+    align-items: center;
+  }
+
+  .login-card {
+    max-width: 430px;
+  }
+
+  .login-mobile-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 55px;
+    color: #7963b8;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  .brand-logo {
+    background: linear-gradient(135deg, #7963b8, #b5a1e3);
+    color: white;
+    box-shadow: 0 7px 17px rgba(121, 99, 184, 0.2);
+  }
+
+  .login-heading h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .login-panel {
+    padding: 28px 18px;
+  }
+
+  .login-mobile-brand {
+    margin-bottom: 40px;
+  }
+}
+
+/* =================================
+   MOBILE PREMIUM LOGIN REDESIGN
+================================= */
+
+@media (max-width: 650px) {
+
+  .login-wrapper {
+    display: flex;
+    flex-direction: column;
+    background: #f5f1fc;
+    min-height: 100%;
+  }
+
+  /* HEADER UNGU */
+
+  .login-visual {
+    display: flex;
+    width: 100%;
+    min-height: 330px;
+    height: 330px;
+    padding: 28px 25px 55px;
+    border-radius: 0 0 35px 35px;
+    background: linear-gradient(
+      135deg,
+      #6750a4 0%,
+      #8970c5 55%,
+      #b7a0e5 100%
+    );
+  }
+
+  .visual-brand {
+    gap: 11px;
+    font-size: 12px;
+  }
+
+  .visual-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+  }
+
+  .visual-main {
+    margin-top: 22px;
+  }
+
+  .visual-tag {
+    font-size: 8px;
+    padding: 7px 11px;
+  }
+
+  .visual-main h1 {
+    font-size: 27px;
+    line-height: 1.25;
+    margin: 15px 0 9px;
+  }
+
+  .visual-main p {
+    font-size: 11px;
+    line-height: 1.6;
+    max-width: 290px;
+    margin: 0;
+  }
+
+  .visual-illustration {
+    position: absolute;
+    right: 15px;
+    bottom: -20px;
+    width: 125px;
+    height: 125px;
+    margin: 0;
+    opacity: 0.95;
+  }
+
+  .circle-a {
+    width: 115px;
+    height: 115px;
+  }
+
+  .circle-b {
+    width: 85px;
+    height: 85px;
+  }
+
+  .illustration-document {
+    width: 67px;
+    height: 82px;
+    border-radius: 11px;
+    gap: 6px;
+  }
+
+  .illustration-document > ion-icon {
+    font-size: 26px;
+  }
+
+  .document-lines {
+    width: 38px;
+    gap: 4px;
+  }
+
+  .document-lines span {
+    height: 3px;
+  }
+
+  .document-check {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    right: -9px;
+  }
+
+  .floating-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    border-radius: 9px;
+  }
+
+  .floating-one {
+    left: 0;
+    top: 12px;
+  }
+
+  .floating-two {
+    right: 0;
+    bottom: 5px;
+  }
+
+  .visual-footer {
+    display: none;
+  }
+
+  /* KARTU LOGIN */
+
+  .login-panel {
+    min-height: auto;
+    width: 100%;
+    flex: 1;
+    padding: 0 19px 35px;
+    margin-top: -35px;
+    position: relative;
+    z-index: 5;
+    background: transparent;
+    align-items: flex-start;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 29px 23px 25px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    background: #ffffff;
+    border: 1px solid rgba(255,255,255,0.9);
+    box-shadow: 0 15px 45px rgba(76, 54, 125, 0.12);
+  }
+
+  .login-mobile-brand {
+    display: none;
+  }
+
+  .login-heading {
+    margin-bottom: 27px;
+  }
+
+  .login-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.7px;
+  }
+
+  .login-heading h2 {
+    font-size: 26px;
+    margin: 10px 0 8px;
+    color: #302449;
+  }
+
+  .login-heading p {
+    font-size: 12px;
+  }
+
+  /* INPUT */
+
+  .login-form {
+    gap: 20px;
+  }
+
+  .input-group {
+    gap: 9px;
+  }
+
+  .input-group label {
+    font-size: 12px;
+  }
+
+  .input-icon-wrapper {
+    min-height: 54px;
+    border-radius: 13px;
+    background: #faf8fe;
+    border: 1px solid #ebe5f5;
+  }
+
+  .input-icon-wrapper:focus-within {
+    background: #ffffff;
+    border-color: #9277cb;
+    box-shadow: 0 0 0 4px rgba(146, 119, 203, 0.10);
+  }
+
+  .custom-input {
+    font-size: 13px;
+  }
+
+  /* TOMBOL */
+
+  ion-button.login-button {
+    height: 54px;
+    margin-top: 7px;
+    --border-radius: 14px;
+    --background: linear-gradient(110deg, #7158b2, #a58bda);
+    --box-shadow: 0 9px 20px rgba(113, 88, 178, 0.25);
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .login-security {
+    margin-top: 25px;
+    font-size: 10px;
+  }
+
+}
+
+/* MENCEGAH AUTOFILL CHROME BERWARNA ABU-ABU */
+
+.login-content input:-webkit-autofill,
+.login-content input:-webkit-autofill:hover,
+.login-content input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #39314c !important;
+  -webkit-box-shadow: 0 0 0 1000px #faf8fe inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+/* PERBAIKAN VISIBILITAS TULISAN LOGIN */
+
+@media (max-width: 650px) {
+
+  .login-visual {
+    min-height: 355px;
+    height: 355px;
+    padding-bottom: 45px;
+  }
+
+  .visual-main {
+    position: relative;
+    z-index: 5;
+    margin-top: 25px;
+    padding-right: 0;
+  }
+
+  .visual-main h1 {
+    color: #ffffff !important;
+    font-size: 29px;
+    line-height: 1.3;
+    max-width: 100%;
+    position: relative;
+    z-index: 5;
+  }
+
+  .visual-main h1 span {
+    color: #f0e8ff !important;
+  }
+
+  .visual-main p {
+    color: #ffffff !important;
+    opacity: 1;
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 100%;
+    position: relative;
+    z-index: 5;
+  }
+
+  .visual-illustration {
+    width: 90px;
+    height: 90px;
+    right: 8px;
+    bottom: -15px;
+    opacity: 0.22;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .visual-tag {
+    color: #ffffff;
+    position: relative;
+    z-index: 5;
+  }
+
+}

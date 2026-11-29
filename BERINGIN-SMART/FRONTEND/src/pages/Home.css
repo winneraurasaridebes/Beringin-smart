@@ -1,0 +1,644 @@
+
+/* =====================================
+   BERINGIN SMART - HOME
+   LAVENDER PREMIUM DASHBOARD
+===================================== */
+
+.home-content {
+  --background: #f5f1fb;
+  font-family: Arial, sans-serif;
+}
+
+.home-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 20px 40px;
+}
+
+/* HEADER */
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #ece4f5;
+  border-radius: 20px 10px 20px 10px;
+  padding: 15px 20px;
+  box-shadow: 0 6px 22px rgba(103, 76, 145, 0.07);
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.home-header .brand-logo {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  border-radius: 17px 17px 17px 5px;
+  background: linear-gradient(145deg, #c3a6eb, #7956b5);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 900;
+  box-shadow: 0 6px 15px rgba(121, 86, 181, 0.22);
+}
+
+.brand-area h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 900;
+  color: #604783;
+  letter-spacing: 0.7px;
+}
+
+.brand-area p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  color: #a294b6;
+}
+
+/* LOGOUT */
+
+.logout-button {
+  margin: 0;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 700;
+  --border-radius: 11px;
+  --border-color: #e8dff3;
+  --color: #7956b5;
+  --background-hover: #f5effb;
+  text-transform: none;
+}
+
+/* WELCOME BANNER */
+
+.welcome-section {
+  position: relative;
+  overflow: hidden;
+  padding: 30px 28px;
+  margin: 27px 0 30px;
+  border-radius: 25px 10px 25px 10px;
+  background: linear-gradient(125deg, #8060b7, #a78bd2 65%, #c4a9e5);
+  box-shadow: 0 12px 28px rgba(126, 94, 181, 0.19);
+}
+
+.welcome-section::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: -55px;
+  top: -90px;
+  border-radius: 50%;
+  border: 28px solid rgba(255, 255, 255, 0.10);
+}
+
+.welcome-section::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: 75px;
+  bottom: -65px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.welcome-label {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.19);
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.welcome-section h1 {
+  position: relative;
+  z-index: 1;
+  margin: 15px 0 9px;
+  color: #ffffff;
+  font-size: 29px;
+  font-weight: 900;
+}
+
+.welcome-section p {
+  position: relative;
+  z-index: 1;
+  max-width: 550px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.welcome-section ion-chip {
+  position: relative;
+  z-index: 1;
+  margin: 14px 0 0;
+  --background: rgba(255, 255, 255, 0.20);
+  --color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* SECTION TITLE */
+
+.section-heading {
+  margin: 12px 2px 16px;
+}
+
+.section-heading h3 {
+  margin: 0 0 6px;
+  color: #604783;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.section-heading p {
+  color: #a093b3;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #ece4f5;
+  border-radius: 20px 10px 20px 10px;
+  padding: 17px 14px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  box-shadow: 0 6px 19px rgba(103, 76, 145, 0.055);
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 15px 15px 15px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.stat-icon.blue {
+  background: #eee9fb;
+  color: #8060bd;
+}
+
+.stat-icon.orange {
+  background: #fff0e9;
+  color: #df9362;
+}
+
+.stat-icon.green {
+  background: #f1e9f8;
+  color: #9b70bd;
+}
+
+.stat-card p {
+  margin: 0 0 6px;
+  color: #a497b7;
+  font-size: 11px;
+}
+
+.stat-card h2 {
+  margin: 0;
+  color: #604783;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+/* FORM CARD */
+
+.home-form-card,
+.report-card {
+  margin: 0 0 17px;
+  border: 1px solid #ece4f5;
+  border-radius: 22px 10px 22px 10px;
+  background: #ffffff;
+  box-shadow: 0 6px 22px rgba(103, 76, 145, 0.055);
+}
+
+.home-form-card {
+  margin-bottom: 32px;
+}
+
+.home-form-card ion-card-content {
+  padding: 23px 20px;
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #695282;
+  font-size: 13px;
+  font-weight: 750;
+  margin: 18px 0 10px;
+}
+
+.form-label ion-icon {
+  color: #9473c4;
+  font-size: 18px;
+}
+
+/* FORM INPUT */
+
+.home-form-card ion-input,
+.home-form-card ion-select,
+.home-form-card ion-textarea {
+  --background: #faf7fd;
+  --color: #594675;
+  --placeholder-color: #b3a7c3;
+  --placeholder-opacity: 1;
+  --highlight-color: #9878c8;
+  --highlight-color-focused: #9878c8;
+  --border-radius: 13px;
+  font-size: 13px;
+  margin-bottom: 7px;
+  border: 1px solid #ebe3f4;
+  border-radius: 13px;
+}
+
+.home-form-card ion-textarea {
+  min-height: 105px;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-button {
+  --background: linear-gradient(135deg, #a78bd4, #7959ae);
+  --background-activated: #6e4e9f;
+  --background-hover: #8061b5;
+  --border-radius: 14px;
+  --box-shadow: 0 7px 17px rgba(133, 98, 184, 0.20);
+  --color: #ffffff;
+  height: 50px;
+  margin-top: 23px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: none;
+}
+
+/* REPORT HEADING */
+
+.report-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.report-heading ion-chip {
+  --background: #f0eafb;
+  --color: #8060b7;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* REPORT LIST */
+
+.report-list {
+  background: transparent;
+  padding: 0;
+}
+
+.report-card {
+  margin-bottom: 14px;
+}
+
+.report-card ion-card-content {
+  padding: 19px;
+}
+
+.report-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.report-top h2 {
+  color: #604783;
+  font-size: 16px;
+  font-weight: 850;
+  margin: 11px 0 0;
+}
+
+.report-top ion-badge {
+  border-radius: 9px;
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: normal;
+}
+
+.report-description {
+  color: #8d819e;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 15px 0;
+}
+
+.report-bottom {
+  border-top: 1px solid #f0eaf5;
+  margin-top: 15px;
+  padding-top: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  color: #a196ae;
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+
+.report-bottom strong {
+  color: #695282;
+}
+
+.report-bottom ion-icon {
+  font-size: 17px;
+  color: #a894c1;
+}
+
+/* BUTTON DETAIL */
+
+.report-card ion-button {
+  --border-radius: 11px;
+  --border-color: #e7dcf2;
+  --color: #8060b7;
+  font-size: 12px;
+  font-weight: 750;
+  text-transform: none;
+  margin-top: 14px;
+}
+
+/* PETUGAS ACTION */
+
+.petugas-actions {
+  margin-top: 14px;
+  border-top: 1px solid #f0eaf5;
+  padding-top: 13px;
+}
+
+.petugas-actions ion-button {
+  --border-radius: 11px;
+  font-size: 12px;
+  font-weight: 750;
+  text-transform: none;
+}
+
+.petugas-actions ion-badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 8px 11px;
+  border-radius: 8px;
+}
+
+/* TOMBOL VERIFIKASI - LAVENDER */
+
+.petugas-actions ion-button.home-verify-button {
+  --background: linear-gradient(110deg, #755bb5, #a48bd8) !important;
+  --background-hover: #8066bd !important;
+  --background-activated: #6950a5 !important;
+  --color: #ffffff !important;
+  --border-radius: 14px;
+  --box-shadow: 0 8px 18px rgba(117, 91, 181, 0.22);
+  font-weight: 700;
+}
+
+.petugas-actions ion-button.home-verify-button::part(native) {
+  background: linear-gradient(110deg, #755bb5, #a48bd8);
+  color: #ffffff;
+}
+
+/* TOMBOL SELESAI - HIJAU */
+
+.petugas-actions ion-button.home-finish-button {
+  --background: #27b978 !important;
+  --background-hover: #209d66 !important;
+  --background-activated: #18895a !important;
+  --color: #ffffff !important;
+  --border-radius: 14px;
+  --box-shadow: 0 8px 18px rgba(39, 185, 120, 0.20);
+  font-weight: 700;
+}
+
+.petugas-actions ion-button.home-finish-button::part(native) {
+  background: #27b978;
+  color: #ffffff;
+}
+
+/* EMPTY STATE */
+
+.empty-report {
+  text-align: center;
+  background: #ffffff;
+  padding: 42px 18px;
+  border: 1px dashed #d9cbe9;
+  border-radius: 20px;
+  color: #a093b3;
+}
+
+.empty-report ion-icon {
+  font-size: 43px;
+  color: #a68bc9;
+}
+
+.empty-report h4 {
+  color: #604783;
+  margin: 13px 0 7px;
+  font-size: 15px;
+  font-weight: 850;
+}
+
+.empty-report p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FOOTER */
+
+.home-footer {
+  text-align: center;
+  padding: 30px 10px 8px;
+}
+
+.home-footer p {
+  color: #8060a4;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1px;
+  margin: 0 0 6px;
+}
+
+.home-footer span {
+  color: #b0a4c0;
+  font-size: 10px;
+}
+
+/* TABLET & DESKTOP */
+
+@media (min-width: 768px) {
+  .home-wrapper {
+    padding: 28px 30px 45px;
+  }
+
+  .welcome-section {
+    padding: 38px 35px;
+  }
+
+  .welcome-section h1 {
+    font-size: 34px;
+  }
+
+  .home-form-card ion-card-content {
+    padding: 28px;
+  }
+
+  .report-card ion-card-content {
+    padding: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .home-wrapper {
+    padding: 14px 13px 28px;
+  }
+
+  .home-header {
+    padding: 13px 14px;
+    border-radius: 17px 9px 17px 9px;
+  }
+
+  .brand-area {
+    gap: 10px;
+  }
+
+  .home-header .brand-logo {
+    width: 42px;
+    height: 42px;
+    font-size: 15px;
+  }
+
+  .brand-area h2 {
+    font-size: 12px;
+  }
+
+  .brand-area p {
+    font-size: 9px;
+  }
+
+  .logout-button {
+    font-size: 10px;
+  }
+
+  .welcome-section {
+    padding: 25px 19px;
+    margin: 22px 0 25px;
+  }
+
+  .welcome-section h1 {
+    font-size: 23px;
+  }
+
+  .welcome-section p,
+  .section-heading p {
+    font-size: 12px;
+  }
+
+  .section-heading h3 {
+    font-size: 16px;
+  }
+
+  .stats-grid {
+    gap: 8px;
+    margin-bottom: 27px;
+  }
+
+  .stat-card {
+    padding: 12px 9px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    border-radius: 15px 8px 15px 8px;
+  }
+
+  .stat-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+
+  .stat-card p {
+    font-size: 10px;
+  }
+
+  .stat-card h2 {
+    font-size: 22px;
+  }
+
+  .home-form-card ion-card-content {
+    padding: 17px 15px;
+  }
+
+  .report-card ion-card-content {
+    padding: 15px;
+  }
+
+  .report-top {
+    flex-wrap: wrap;
+  }
+
+  .report-top h2 {
+    font-size: 15px;
+  }
+
+  .report-bottom {
+    font-size: 10px;
+  }
+
+  .report-heading {
+    align-items: flex-start;
+  }
+}
